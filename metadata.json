@@ -1,0 +1,8 @@
+{
+  "name": "BotKeeper 24/7 - Telegram Bot Monitor",
+  "description": "A professional dashboard to keep your Telegram Bot Admin Panel alive and monitor it 24/7 with built-in keep-alive pings and AI support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
